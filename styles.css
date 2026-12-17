@@ -395,6 +395,110 @@ body {
   letter-spacing: 0.04em;
 }
 
+/* =========================================================
+   ABOUT-ABSCHNITT ([INFO] ABOUT_DEV)
+   ========================================================= */
+
+.about-panel {
+  position: relative;
+  margin-top: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-panel:hover {
+  border-color: var(--border-bright);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.55),
+    0 0 28px rgba(0, 230, 118, 0.14);
+}
+
+.about-panel:hover .corner {
+  opacity: 1;
+}
+
+.about-body {
+  display: grid;
+  grid-template-columns: minmax(250px, 310px) 1fr;
+  gap: 1.75rem;
+  padding: 1.65rem 1.5rem 1.5rem;
+  align-items: start;
+}
+
+.about-meta {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  background: #060b08;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.meta-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed rgba(25, 52, 37, 0.9);
+}
+
+.meta-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.meta-row dt {
+  color: var(--accent);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.meta-row dd {
+  margin: 0;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.about-text h2 {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  letter-spacing: 0.05em;
+  color: var(--text);
+}
+
+.about-text h2 .prompt-symbol {
+  margin-right: 0.35rem;
+}
+
+.about-text p {
+  margin: 0 0 0.95rem;
+  color: var(--text-muted);
+  font-size: 0.97rem;
+  line-height: 1.65;
+}
+
+.about-text p strong {
+  color: var(--text);
+}
+
+.about-tags {
+  margin-top: 0.45rem;
+  margin-bottom: 0;
+}
+
 /* Untere Statusleiste */
 .status-bar {
   display: flex;
@@ -496,6 +600,16 @@ body {
     gap: 1.25rem;
   }
 
+  .about-panel {
+    margin-top: 1.25rem;
+  }
+
+  .about-body {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1.25rem 1rem 1.15rem;
+  }
+
   .card-content {
     padding: 1.25rem 1rem 1.15rem;
   }
@@ -519,6 +633,7 @@ body {
   }
 
   .tool-card,
+  .about-panel,
   .corner,
   .btn-primary,
   .status-right a {
