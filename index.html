@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SYS://RIDSNAKE — Tools &amp; Downloads</title>
+  <meta name="description" content="Schlanke, schnelle Offline-Tools für Windows von Ridsnake. Gebaut mit Rust &amp; Tauri — ohne Cloud, ohne Werbung, ohne Ballast.">
+
+  <!-- Vorschau-Karte beim Teilen auf Discord, WhatsApp usw. -->
+  <meta property="og:title" content="SYS://RIDSNAKE — Tools &amp; Downloads">
+  <meta property="og:description" content="Schlanke Offline-Programme für Windows. Lokal, schnell und ohne Cloud-Zwang.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ridsnake.github.io/assets/phase4-preview.jpg">
+
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <!-- Dezentes CRT-Scanline-Overlay (klickbar bleibt alles darunter) -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <div class="console-shell">
+    <!-- Obere Systemleiste im Stil deiner Desktop-Apps -->
+    <div class="window-bar">
+      <div class="window-title">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>SYS://RIDSNAKE</span>
+      </div>
+      <div class="window-meta">
+        <span>STATUS: ONLINE</span>
+        <span class="sep">|</span>
+        <span>MODULE: 02</span>
+      </div>
+    </div>
+
+    <!-- Hauptbereich -->
+    <div class="console-body">
+      <header class="hero">
+        <p class="hero-kicker">&gt; LAUNCHER // WINDOWS x64</p>
+        <h1>SYS://RIDSNAKE</h1>
+        <p class="hero-subtitle">
+          Schnelle, lokale Offline-Programme für Windows — ohne Cloud,
+          ohne Werbung und ohne unnötigen Ballast.
+        </p>
+        <div class="terminal-prompt" aria-hidden="true">
+          <span class="prompt-symbol">$</span>
+          <span class="prompt-text">select_tool --mode offline --no-bloat</span>
+          <span class="cursor">_</span>
+        </div>
+      </header>
+
+      <!-- Projekt-Karten -->
+      <main class="tool-grid" aria-label="Verfügbare Programme">
+
+        <!-- ============================================
+             MODUL 01: RAWSIGHT
+             ============================================ -->
+        <article class="tool-card">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="card-topbar">
+            <span class="module-id">[01] IMAGE_ENGINE</span>
+            <span class="module-version">v1.0.0</span>
+          </div>
+
+          <div class="card-media">
+            <!-- Tipp: Für den animierten Loop einfach gegen assets/rawsight_header_.gif tauschen -->
+            <img
+              src="assets/rawsight-preview.png"
+              alt="Vorschau von RawSight"
+              loading="eager"
+            >
+          </div>
+
+          <div class="card-content">
+            <h2>RawSight</h2>
+            <p class="card-desc">
+              Schneller Offline-Bildbetrachter für Windows mit Zuschneiden,
+              Metadaten-Ansicht und Multi-Core-Batch-Konverter. Native
+              Performance ohne Cloud und ohne Ballast.
+            </p>
+
+            <div class="tag-row" aria-label="Schlagwörter">
+              <span class="tag">Rust</span>
+              <span class="tag">Tauri v2</span>
+              <span class="tag">Offline</span>
+              <span class="tag">Portable</span>
+            </div>
+
+            <div class="card-action">
+              <a
+                class="btn-primary"
+                href="https://github.com/Ridsnake/rawsight/releases/latest/download/rawsight.exe"
+                rel="noopener noreferrer"
+              >
+                [ DOWNLOAD RAWSIGHT.EXE ]
+              </a>
+              <p class="file-hint">Windows x64 &middot; Direkter EXE-Download</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- ============================================
+             MODUL 02: PHASE 4 CONVERTER
+             ============================================ -->
+        <article class="tool-card">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="card-topbar">
+            <span class="module-id">[02] VIDEO_CONVERTER</span>
+            <span class="module-version">v1.0.0</span>
+          </div>
+
+          <div class="card-media">
+            <img
+              src="assets/phase4-preview.jpg"
+              alt="Vorschau von Phase 4 Converter"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="card-content">
+            <h2>Phase 4 Converter</h2>
+            <p class="card-desc">
+              Lokaler 4-Schritt-Videokonverter mit FFmpeg und GPU-Turbo für
+              MP4, MKV und WebM. Keine Dateilimits, kein Upload — inklusive
+              verlustfreier Stream-Kopie in rund einer Sekunde.
+            </p>
+
+            <div class="tag-row" aria-label="Schlagwörter">
+              <span class="tag">FFmpeg</span>
+              <span class="tag">GPU-Turbo</span>
+              <span class="tag">Offline</span>
+              <span class="tag">Portable</span>
+            </div>
+
+            <div class="card-action">
+              <a
+                class="btn-primary"
+                href="https://github.com/Ridsnake/phase-4-converter/releases/latest/download/phase-4-converter.exe"
+                rel="noopener noreferrer"
+              >
+                [ DOWNLOAD PHASE-4.EXE ]
+              </a>
+              <p class="file-hint">Windows x64 &middot; Direkter EXE-Download</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- ============================================
+             VORLAGE FÜR DEIN NÄCHSTES TOOL
+             Einfach die Kommentarzeichen entfernen und anpassen:
+
+        <article class="tool-card">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="card-topbar">
+            <span class="module-id">[03] KATEGORIE</span>
+            <span class="module-version">v1.0.0</span>
+          </div>
+
+          <div class="card-media">
+            <img
+              src="assets/neues-tool.png"
+              alt="Vorschau von Neues Tool"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="card-content">
+            <h2>Neues Tool</h2>
+            <p class="card-desc">
+              Kurze, knackige Beschreibung in zwei Sätzen.
+            </p>
+
+            <div class="tag-row" aria-label="Schlagwörter">
+              <span class="tag">Rust</span>
+              <span class="tag">Offline</span>
+              <span class="tag">Portable</span>
+            </div>
+
+            <div class="card-action">
+              <a
+                class="btn-primary"
+                href="https://github.com/Ridsnake/REPO-NAME/releases/latest/download/DATEINAME.exe"
+                rel="noopener noreferrer"
+              >
+                [ DOWNLOAD DATEI.EXE ]
+              </a>
+              <p class="file-hint">Windows x64 &middot; Direkter EXE-Download</p>
+            </div>
+          </div>
+        </article>
+        -->
+
+      </main>
+    </div>
+
+    <!-- Untere Statusleiste im Stil deiner Apps -->
+    <footer class="status-bar">
+      <div class="status-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>SYS://BEREIT</span>
+      </div>
+      <div class="status-right">
+        <span>Created with <span class="heart" aria-label="Liebe">&#9829;</span> by <strong>Ridsnake</strong></span>
+        <span class="sep">|</span>
+        <span>2026</span>
+        <span class="sep">|</span>
+        <a href="https://github.com/Ridsnake" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="sep">|</span>
+        <a href="https://www.instagram.com/ridsnake.dev/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span class="sep">|</span>
+        <a href="https://www.facebook.com/GrmanFear" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <span class="sep">|</span>
+        <a href="https://discord.com/users/502198783682281472" target="_blank" rel="noopener noreferrer">Discord</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
